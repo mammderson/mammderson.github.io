@@ -19,14 +19,12 @@ function BuyTicketsButton() {
   )
 }
 
-// Rendered inside Night Activities. Keeps id="pj-party" so its nav link lands here.
+// Its own section, between Day Activities and Night Activities. id="pj-party" is where its nav link lands.
 // The first buy button comes right after where/when, so it shows without scrolling after a nav jump.
 export function PjParty() {
   return (
-    <div id="pj-party" className="subsection">
-      <h3 className="subsection-title">
-        Saturday Night: <span className="title-gold">PJ Party!</span> <DiscoBall />
-      </h3>
+    <section id="pj-party" className="section">
+      <h2>PJ Party! <DiscoBall /></h2>
       <p>
         <strong>Where:</strong> {p.where}{' '}
         <MapPill provider="apple" url={links.limelightAppleMaps} />{' '}
@@ -95,6 +93,6 @@ export function PjParty() {
           alt="Mammderson 2027 save the date: PJ Party, Limelight Hotel, Mammoth, January 23, 2027"
         />
       </picture>
-    </div>
+    </section>
   )
 }

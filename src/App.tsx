@@ -14,6 +14,7 @@ import { Faq } from './sections/Faq'
 import { Questions } from './sections/Questions'
 import { Day } from './sections/Day'
 import { Night } from './sections/Night'
+import { PjParty } from './sections/PjParty'
 import { Swag } from './sections/Swag'
 import { WhatsApp } from './sections/WhatsApp'
 
@@ -77,6 +78,7 @@ export default function App() {
         <Accommodations />
         <WhatsApp />
         <Day />
+        <PjParty />
         <Night />
         <Swag />
         <Faq />

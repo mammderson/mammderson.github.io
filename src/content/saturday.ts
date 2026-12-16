@@ -50,7 +50,7 @@ export const saturday = {
     ],
   },
   alternatives: {
-    title: 'Alternative Activities',
+    title: 'Off the slopes',
     // Shown as cards (icon, name, Learn more pill) after the first paragraph
     activities: [
       { name: 'Snow tubing', icon: faLifeRing, linkKey: 'snowTubing' },
@@ -63,6 +63,6 @@ export const saturday = {
       'Not hitting the slopes? No problem! There are plenty of other ways to enjoy Mammoth, from snow tubing and hiking to natural hot springs to bowling, spa days, and more.',
     // Shown after the cards. {whatsapp} is replaced with a "WhatsApp community" link pill.
     planning:
-      "We'll share high-level information and ideas for alternative activities, but planning and coordination will be self-service. Use the {whatsapp} to connect with fellow attendees, organize groups, and make your own plans.",
+      "We'll share high-level information and ideas for activities off the slopes, but planning and coordination will be self-service. Use the {whatsapp} to connect with fellow attendees, organize groups, and make your own plans.",
   },
 }

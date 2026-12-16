@@ -314,6 +314,10 @@ details.group-rates > summary:focus-visible { outline: 2px solid var(--gold); ou
 }
 details.group-rates[open] > summary { margin-bottom: 0.75rem; border-radius: 0.6rem 0.6rem 0 0; }
 details.group-rates[open] > summary::after { transform: rotate(180deg); }
+/* Accommodations: Limelight's details use the same box as the group rates */
+.section .subsection-title.stay-title { margin-top: 2.5rem; }
+details.group-rates.stay-box > summary::before { content: '🏔️'; }
+details.group-rates.nights-box > summary::before { content: '🌙'; }
 .group-rates-key {
   margin: 0.75rem 0;
   padding: 0.6rem 0.8rem;
@@ -508,7 +512,6 @@ h1, h2, h3, .tagline { text-wrap: balance; }
   color: #f5b800;
   text-shadow: 0 1px 1px rgba(0, 59, 92, 0.18); /* a faint dark-blue shadow, which also helps the letters stand out from the white */
 }
-.section .subsection-title.airbnb-title { margin-top: 2.5rem; }
 .section .subsection-title + h4 { margin-top: 0; } /* first subheading right under a title: the title's own gap is enough */
 
 /* Topic headings (Dinner, Mammoth Lodges, Ikon Pass...) look the same as the h3 topics in Accommodations (How to book, Cost...).
@@ -825,7 +828,7 @@ a.text-link:hover { color: #8bb8e8; } /* UCLA "Lighter Blue" */
   /* Match the other tiles in the open menu: same shape and padding (the pill's own smaller padding would win otherwise) */
   .nav li a.nav-tickets { display: flex; padding: 0.45rem 0.5rem; border-radius: 0.5rem; }
   /* PJ Party gets a full-width row of its own, so it stands out and Swag + FAQ pair up on the last row */
-  .nav li:has(> a.nav-tickets) { grid-column: 1 / -1; }
+  .nav ul.open li:last-child { grid-column: 1 / -1; } /* 7 links in 2 columns: the last one (FAQ) takes the whole bottom row */
 }
 /* The PJ Party link in the nav's link list is gold, on wide screens and in the phone menu.
    (In the phone menu a dark tile would look like "the page you're on".) Same sheen as the blue pills. */

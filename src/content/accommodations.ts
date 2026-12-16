@@ -67,5 +67,5 @@ export const accommodations = {
     ],
     button: 'Browse Airbnbs',
   },
-  alternatives: "Other options include booking through Airbnb or OAC's Campus Groups ticket.",
+  alternatives: "You can also book through OAC's Campus Groups ticket.",
 }

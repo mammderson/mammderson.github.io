@@ -76,7 +76,7 @@ export const faq: FaqItem[] = [
     question: 'Do I have to know how to ski?',
     answer:
       'No! Skiing is totally optional, but highly recommended if you want to experience the full Mammoth magic. Classes are also available. There are plenty of other fun activities in Mammoth too, see {link}.',
-    inlineLink: { label: 'Day Activities > Alternative Activities', href: '#alternative-activities' },
+    inlineLink: { label: 'Day Activities > Off the slopes', href: '#alternative-activities' },
   },
   {
     question: 'Ticket transfers, waitlist and room block space',

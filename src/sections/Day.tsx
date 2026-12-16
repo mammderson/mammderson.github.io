@@ -8,7 +8,7 @@ import { Pill } from '../components/Pill'
 import { Section } from '../components/Section'
 import { links, saturday as s } from '../content'
 
-// Saturday daytime: skiing/snowboarding and alternative activities.
+// Saturday daytime: activities off the slopes, then skiing/snowboarding.
 export function Day() {
   // Split the planning text around its {whatsapp} placeholder so the link pill can sit inline
   const [beforeWhatsApp, afterWhatsApp] = s.alternatives.planning.split('{whatsapp}')
@@ -16,6 +16,21 @@ export function Day() {
   return (
     <Section id="day" title="Day Activities">
       <p className="section-intro">{s.intro}</p>
+      {/* id is the target of the FAQ link ("see Day Activities > Off the slopes") */}
+      <div id="alternative-activities" className="subsection">
+        <h3 className="subsection-title">{s.alternatives.title}</h3>
+        <p>{s.alternatives.intro}</p>
+        <div className="activity-cards">
+          {s.alternatives.activities.map((activity) => (
+            <div key={activity.name} className="activity-card">
+              <FontAwesomeIcon icon={activity.icon} className="activity-icon" />
+              <span className="activity-name">{activity.name}</span>
+              <Pill url={links[activity.linkKey]} variant="white">Learn more</Pill>
+            </div>
+          ))}
+        </div>
+        <p>{beforeWhatsApp}<Pill url={links.whatsappCommunity}>WhatsApp community</Pill>{afterWhatsApp}</p>
+      </div>
       <div className="subsection">
         <h3 className="subsection-title">{s.skiing.title}</h3>
 
@@ -62,21 +77,6 @@ export function Day() {
         </p>
       </div>
 
-      {/* id is the target of the FAQ link ("see Day Activities > Alternative Activities") */}
-      <div id="alternative-activities" className="subsection">
-        <h3 className="subsection-title">{s.alternatives.title}</h3>
-        <p>{s.alternatives.intro}</p>
-        <div className="activity-cards">
-          {s.alternatives.activities.map((activity) => (
-            <div key={activity.name} className="activity-card">
-              <FontAwesomeIcon icon={activity.icon} className="activity-icon" />
-              <span className="activity-name">{activity.name}</span>
-              <Pill url={links[activity.linkKey]} variant="white">Learn more</Pill>
-            </div>
-          ))}
-        </div>
-        <p>{beforeWhatsApp}<Pill url={links.whatsappCommunity}>WhatsApp community</Pill>{afterWhatsApp}</p>
-      </div>
     </Section>
   )
 }

@@ -11,11 +11,11 @@ interface NavLink {
 }
 
 const navLinks: NavLink[] = [
-  { id: 'stay', label: 'Stay' },
+  { id: 'stay', label: 'Stay', tag: 'New' },
   { id: 'whatsapp', label: 'WhatsApp' },
   { id: 'day', label: 'Day Activities', phoneEmoji: '🎿' }, // hints that skiing & snowboarding are in here
-  { id: 'night', label: 'Night Activities' },
   { id: 'pj-party', label: '🪩 PJ Party', highlight: true },
+  { id: 'night', label: 'Night Activities' },
   { id: 'swag', label: 'Swag', tag: 'New' },
   { id: 'faq', label: 'FAQ' },
 ]

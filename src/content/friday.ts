@@ -1,6 +1,6 @@
 export const friday = {
   intro:
-    "Your Friday is totally up to you and your crew! Whether that means Canyon Lodge's après party, sipping happy hour drinks at Limelight, exploring Mammoth's local dining spots, or kicking back in the hot tub, the night is yours to make.",
+    "The other nights are totally up to you and your crew. Here are some things you could do!",
   options: [
     {
       title: 'Après at Canyon Lodge',
