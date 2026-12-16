@@ -100,7 +100,7 @@ export function PromoVideo({ placement, onLight = false }: PromoVideoProps) {
             <div className="video-end">
               <p className="video-end-title">{promoVideo.endTitle}</p>
               <ExternalLink url={links.campusGroupsPjParty} variant="button" className="button-tickets shine">
-                🎟️ Answer the call
+                🎟️ Get Your Tickets Now
               </ExternalLink>
               <button type="button" className="video-replay" onClick={replay}>
                 ↻ Watch again

@@ -60,5 +60,12 @@ export const accommodations = {
     'Après menu served 3PM to 6PM',
     'Dinner served 4PM to 10PM',
   ],
+  airbnb: {
+    title: 'Airbnb with friends',
+    body: [
+      "Want to stretch your budget? Grab a few classmates and split an Airbnb. A bigger place split between friends can come out to a lot less per person than a hotel room.",
+    ],
+    button: 'Browse Airbnbs',
+  },
   alternatives: "Other options include booking through Airbnb or OAC's Campus Groups ticket.",
 }

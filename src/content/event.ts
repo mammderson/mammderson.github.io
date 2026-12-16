@@ -1,7 +1,7 @@
 export const event = {
   presentedBy: 'Social Affairs Proudly Presents',
   name: 'MAMMDERSON 2027',
-  tagline: 'The most anticipated FEMBA weekend of the year',
+  tagline: 'The most anticipated weekend of the year',
   dateDisplay: 'January 22–24, 2027',
   location: 'Mammoth Mountain',
   countdownTarget: '2027-01-23T19:00:00-08:00', // PJ Party start: Saturday 7PM, Pacific time

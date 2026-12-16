@@ -20,6 +20,7 @@ export const links = {
   limelightLounge:'https://www.limelighthotels.com/mammoth/dining',
   limelightAmenities: 'https://www.limelighthotels.com/mammoth/stay/amenities',
   roomBlockBooking: "https://www.limelighthotels.com/mammoth/reservations#/booking/step-1?data=('hGhd!'limelight-mammoth'~aeE0DdtE5Dfs.rGat!2~cn!0~cg.alCpo3co3gp!'1549596'~rn.rm3rt*)Bry3rk3re.rr3ss.de.oFBax!0~cy3ds!('pHls3as3st3hHeF~myCsHcHad3nF*!null.AB3*~8%2F2A!%5BB%5D~C!false~D8027'~E!'018Fe*)GsA('He3%01HGFEDCBA83.*_",
+  airbnbWishlist: 'https://www.airbnb.com/wishlists/invite/b7c8c8bc-f3e2-4e88-bcd9-12bc18475115?s=67&unique_share_id=3f51e8bb-120f-40a7-aca7-f0726e4dddb1', // Accommodations > Airbnb
   campusGroupsPjParty: 'https://cglink.me/2cV/r1930194',
   mountainReport: 'https://www.mammothmountain.com/on-the-mountain/mountain-report',
   roadConditions: 'https://www.mammothmountain.com/on-the-mountain/road-conditions',
@@ -31,4 +32,5 @@ export const links = {
   hotSprings: 'https://brittsbellavita.com/natural-hot-springs-mammoth-lakes/',
   winterHiking: 'https://www.visitmammoth.com/blogs/8-places-winter-hiking-mammoth-lakes/',
   spas: 'https://www.visitmammoth.com/things-to-do/spas-fitness/',
+  preOrderForm: 'https://forms.gle/aTXvdHZbLTLgjq217',
 }

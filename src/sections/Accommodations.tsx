@@ -64,6 +64,12 @@ export function Accommodations() {
       <h3>Additional items</h3>
       <BulletList items={a.additionalItems} />
       <p>{a.alternatives}</p>
+
+      <h3 className="subsection-title airbnb-title">{a.airbnb.title}</h3>
+      {a.airbnb.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      <p>
+        <ExternalLink url={links.airbnbWishlist} variant="button">{a.airbnb.button}</ExternalLink>
+      </p>
     </Section>
   )
 }
