@@ -7,6 +7,7 @@ interface NavLink {
   label: string
   highlight?: boolean // renders the link as the flashy ticket pill
   phoneEmoji?: string // shown before the label in the phone menu only
+  tag?: string // small gold tag on the link's top-right corner, e.g. "New"
 }
 
 const navLinks: NavLink[] = [
@@ -15,7 +16,7 @@ const navLinks: NavLink[] = [
   { id: 'day', label: 'Day Activities', phoneEmoji: '🎿' }, // hints that skiing & snowboarding are in here
   { id: 'night', label: 'Night Activities' },
   { id: 'pj-party', label: '🪩 PJ Party', highlight: true },
-  { id: 'swag', label: 'Swag' },
+  { id: 'swag', label: 'Swag', tag: 'New' },
   { id: 'faq', label: 'FAQ' },
 ]
 
@@ -61,6 +62,7 @@ export function Nav() {
             >
               {link.phoneEmoji && <span className="nav-phone-emoji" aria-hidden="true">{link.phoneEmoji} </span>}
               {link.label}
+              {link.tag && <span className="nav-tag">{link.tag}</span>}
             </a>
           </li>
         ))}

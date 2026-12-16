@@ -72,7 +72,12 @@ export function PjParty() {
         </thead>
         <tbody>
           {p.tiers.map((t) => (
-            <tr key={t.name}><td>{t.name}</td><td>{t.quantity}</td><td>${t.price}</td></tr>
+            // A tier with text in place of a number for its price (e.g. 'Sold out') gets the stamp and a grayed-out row
+            <tr key={t.name} className={typeof t.price === 'string' ? 'tier-sold-out' : undefined}>
+              <td>{t.name}</td>
+              <td>{t.quantity}</td>
+              <td>{typeof t.price === 'number' ? `$${t.price}` : <span className="sold-out-stamp">{t.price}</span>}</td>
+            </tr>
           ))}
         </tbody>
       </table>

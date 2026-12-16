@@ -61,6 +61,12 @@ a { color: var(--ucla-blue); }
 .nav ul { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .nav a { text-decoration: none; color: var(--deep-blue); font-weight: 500; }
 .nav a:hover { color: var(--ucla-blue); }
+/* Absolutely positioned, so the tag doesn't change the nav's height or the spacing between links */
+.nav li a:has(> .nav-tag) { position: relative; }
+.nav-tag { position: absolute; top: -0.55rem; right: -0.9rem; padding: 0.1rem 0.35rem; border-radius: 999px; background: #e30000; color: var(--snow); font-size: 0.6rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; pointer-events: none; }
+/* Same pill, sitting inline at the end of a headline */
+.new-tag { display: inline-block; margin-left: 0.6rem; padding: 0.2rem 0.55rem; border-radius: 999px; background: #e30000; color: var(--snow); font-family: var(--font-body, sans-serif); font-size: 0.75rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: middle; }
+@media (max-width: 900px) { .nav li a > .nav-tag { top: 0.2rem; right: 0.3rem; } }
 .nav-brand { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--font-display); font-weight: 700 !important; letter-spacing: 0.04em; font-size: 1.25rem; text-transform: uppercase; }
 .nav-brand-logo { height: 2.25rem; width: auto; display: block; }
 
@@ -889,6 +895,8 @@ a.text-link:hover { color: #8bb8e8; } /* UCLA "Lighter Blue" */
 
 /* PJ Party tier table: Price gets a wider column than Tickets available */
 .tier-col-quantity { width: 22%; }
+.tier-sold-out td:not(:last-child) { color: var(--muted); }
+.sold-out-stamp { display: inline-block; padding: 0.2rem 0.5rem; border: 3px double #e30000; border-radius: 0.4rem; color: #e30000; font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; line-height: 1.1; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; transform: rotate(-7deg); }
 .tier-col-price { width: 30%; }
 
 /* FAQ answer links: a row of pills that wraps on narrow screens */
