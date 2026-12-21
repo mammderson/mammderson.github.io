@@ -51,12 +51,18 @@ export function PjParty() {
 
       <p>{p.uberNote}</p>
       
-      {[p.theme, p.food, p.music].map((block) => (
+      {[p.theme, p.food].map((block) => (
         <div key={block.title}>
           <h4>{block.title}</h4>
           <p>{block.body}</p>
         </div>
       ))}
+      <div>
+        <h4>{p.music.title}</h4>
+        <p>
+          {p.music.body} <ExternalLink url={links.freshTracks}>{p.music.djName}</ExternalLink>{p.music.afterDj}
+        </p>
+      </div>
 
       <h4>Ticket Tiers</h4>
       <p>{p.ticketsNote}</p>

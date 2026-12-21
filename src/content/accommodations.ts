@@ -61,11 +61,11 @@ export const accommodations = {
     'Dinner served 4PM to 10PM',
   ],
   airbnb: {
-    title: 'Airbnb with friends',
-    body: [
-      "Want to stretch your budget? Grab a few classmates and split an Airbnb. A bigger place split between friends can come out to a lot less per person than a hotel room.",
-    ],
-    button: 'Browse Airbnbs',
+    title: 'Airbnb & carpool with friends',
+    body: "Want to stretch your budget? Don't have a snow-appropriate car? Grab a few classmates, split an Airbnb, and carpool up together.",
+    browseLink: 'Browse Airbnb', // inline link in the sentence, opens the Airbnb wishlist
+    afterBrowse: 'and sign up below!',
+    signupButton: 'Room & Ride sign-up', // big button, opens the rides + rooms Google Sheet
   },
   alternatives: "You can also book through OAC's Campus Groups ticket.",
 }

@@ -113,12 +113,16 @@ export function Accommodations() {
         <Tabs tabs={limelightTabs} label="Limelight details" className="group-rates-tabs" />
       </details>
 
-      <h3 className="subsection-title stay-title">
+      <h3 id="roomride" className="subsection-title stay-title">
         {a.airbnb.title}<span className="new-tag">New</span>
       </h3>
-      {a.airbnb.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <p>
-        <ExternalLink url={links.airbnbWishlist} variant="button">{a.airbnb.button}</ExternalLink>
+        {a.airbnb.body}{' '}
+        <ExternalLink url={links.airbnbWishlist}>{a.airbnb.browseLink}</ExternalLink>{' '}
+        {a.airbnb.afterBrowse}
+      </p>
+      <p>
+        <ExternalLink url={links.ridesRoomsSheet} variant="button">{a.airbnb.signupButton}</ExternalLink>
       </p>
       <p>{a.alternatives}</p>
     </Section>

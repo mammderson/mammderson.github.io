@@ -315,7 +315,7 @@ details.group-rates > summary:focus-visible { outline: 2px solid var(--gold); ou
 details.group-rates[open] > summary { margin-bottom: 0.75rem; border-radius: 0.6rem 0.6rem 0 0; }
 details.group-rates[open] > summary::after { transform: rotate(180deg); }
 /* Accommodations: Limelight's details use the same box as the group rates */
-.section .subsection-title.stay-title { margin-top: 2.5rem; }
+.section .subsection-title.stay-title { margin-top: 2.5rem; scroll-margin-top: 1rem; } /* a #roomride link lands just below the sticky nav (adds to the page's scroll-padding-top) */
 details.group-rates.stay-box > summary::before { content: '🏔️'; }
 details.group-rates.nights-box > summary::before { content: '🌙'; }
 .group-rates-key {

@@ -21,6 +21,8 @@ export const links = {
   limelightAmenities: 'https://www.limelighthotels.com/mammoth/stay/amenities',
   roomBlockBooking: "https://www.limelighthotels.com/mammoth/reservations#/booking/step-1?data=('hGhd!'limelight-mammoth'~aeE0DdtE5Dfs.rGat!2~cn!0~cg.alCpo3co3gp!'1549596'~rn.rm3rt*)Bry3rk3re.rr3ss.de.oFBax!0~cy3ds!('pHls3as3st3hHeF~myCsHcHad3nF*!null.AB3*~8%2F2A!%5BB%5D~C!false~D8027'~E!'018Fe*)GsA('He3%01HGFEDCBA83.*_",
   airbnbWishlist: 'https://www.airbnb.com/wishlists/invite/b7c8c8bc-f3e2-4e88-bcd9-12bc18475115?s=67&unique_share_id=3f51e8bb-120f-40a7-aca7-f0726e4dddb1', // Accommodations > Airbnb
+  ridesRoomsSheet: 'https://docs.google.com/spreadsheets/d/1fk0f9R_po547a53NYTdwzDqVoSc0AK1WOhO-SUe6o5g/edit?usp=sharing', // Accommodations > Airbnb & Carpool with friends > Room & Ride sign-up (opens the Start here tab)
+  freshTracks: 'https://freshtracksentertainment.com', // PJ Party > Music (the DJ's website)
   campusGroupsPjParty: 'https://cglink.me/2cV/r1930194',
   mountainReport: 'https://www.mammothmountain.com/on-the-mountain/mountain-report',
   roadConditions: 'https://www.mammothmountain.com/on-the-mountain/road-conditions',

@@ -30,6 +30,8 @@ export const pjParty = {
   },
   music: {
     title: 'Music',
-    body: "Bedtime? Not a chance! We're keeping the party going with late-night beats and dance floor energy. DJ talent to be announced!",
+    body: "Bedtime? Not a chance! We're keeping the party going with late-night beats from DJ Rick of",
+    djName: 'FreshTracks Entertainment', // linked to the DJ's website
+    afterDj: ', an award-winning Mammoth Lakes DJ service known for fast, fluid, multi-genre sets and packed dance floors.',
   },
 }
