@@ -5,6 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { GroupRates } from '../components/GroupRates'
 import { MapPill } from '../components/MapPill'
 import { Pill } from '../components/Pill'
+import { ReelStrip } from '../components/ReelStrip'
 import { Section } from '../components/Section'
 import { links, saturday as s } from '../content'
 
@@ -30,6 +31,7 @@ export function Day() {
           ))}
         </div>
         <p>{beforeWhatsApp}<Pill url={links.whatsappCommunity}>WhatsApp community</Pill>{afterWhatsApp}</p>
+        <ReelStrip />
       </div>
       <div className="subsection">
         <h3 className="subsection-title">{s.skiing.title}</h3>

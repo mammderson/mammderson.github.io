@@ -11,7 +11,7 @@ export const whatsapp = {
     },
     { name: 'General', description: 'Questions, conversations, and everything in between' },
     { name: 'Class Groups', description: 'Connect with your fellow classmates' },
-    { name: 'Carpool', description: 'Coordinate rides to and from Mammoth' },
+    { name: 'Airbnb/Carpool', description: 'Coordinate rides and rooms' },
   ],
   closing:
     'Please direct your questions to the appropriate WhatsApp group so everyone can benefit from shared information and stay in the loop.',

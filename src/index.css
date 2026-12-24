@@ -264,6 +264,13 @@ tbody tr:nth-child(even) { background: var(--ice); }
 .card { padding: 1.25rem; border: 1px solid var(--ice-border); border-top: 4px solid var(--ucla-blue); border-radius: 0.75rem; background: var(--ice); }
 .card h3 { margin-top: 0; }
 .card p { margin-bottom: 0; }
+/* Phones: the WhatsApp group cards sit two across and are more compact, so the section is much shorter */
+@media (max-width: 600px) {
+  #whatsapp .cards { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+  #whatsapp .card { padding: 0.7rem 0.75rem; }
+  #whatsapp .card h3 { margin-bottom: 0.25rem; font-size: 1rem; }
+  #whatsapp .card p { font-size: 0.85rem; line-height: 1.35; }
+}
 
 details { border: 1px solid var(--ice-border); border-radius: 0.5rem; padding: 0.75rem 1rem; margin-bottom: 0.75rem; }
 details[open] { background: var(--ice); }
@@ -318,6 +325,7 @@ details.group-rates[open] > summary::after { transform: rotate(180deg); }
 .section .subsection-title.stay-title { margin-top: 2.5rem; scroll-margin-top: 1rem; } /* a #roomride link lands just below the sticky nav (adds to the page's scroll-padding-top) */
 details.group-rates.stay-box > summary::before { content: '🏔️'; }
 details.group-rates.nights-box > summary::before { content: '🌙'; }
+details.group-rates.reel-box > summary::before { content: '🎬'; }
 .group-rates-key {
   margin: 0.75rem 0;
   padding: 0.6rem 0.8rem;
@@ -999,3 +1007,17 @@ a.pill.pill-white:hover { border-color: var(--deep-blue); background: var(--deep
   .swag-item { grid-template-columns: 1fr; gap: 1rem; }
   .swag-figure { max-width: 20rem; margin: 0 auto; }
 }
+
+/* Instagram reels under Day Activities > Off the slopes: tabs, one reel showing at a time */
+/* Smaller pills than the other tabs, so four or five reel tabs fit; more than fit wrap onto a second line, even on a phone */
+.group-rates-tabs.reel-tabs { flex-wrap: wrap; gap: 0.3rem; margin: 0.5rem 0 0.75rem; }
+.group-rates-tabs.reel-tabs button { flex: 0 1 auto; padding: 0.25rem 0.6rem; font-size: 0.8rem; white-space: nowrap; }
+.reel-strip { display: flex; flex-wrap: wrap; gap: 1rem; }
+.reel-slide { flex: 0 1 20.5rem; max-width: 100%; margin: 0; }
+.reel-frame { position: relative; }
+.reel-overlay { position: absolute; inset: 0; border-radius: 0.75rem; cursor: pointer; }
+.reel-embed { display: block; width: 100%; height: 39rem; /* tall enough for the whole embed (about 616px) so nothing is cut off */ border: 1px solid var(--ice-border); border-radius: 0.75rem; background: var(--snow); }
+.reel-credit { display: block; margin-top: 0.35rem; font-size: 0.85rem; font-style: italic; color: var(--muted); }
+.reel-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; padding: 1.5rem; border: 1px solid var(--ice-border); border-radius: 0.75rem; background: var(--ice); text-align: center; }
+.reel-card-play { font-size: 2rem; color: var(--ucla-blue); }
+.reel-card-caption { font-weight: 600; color: var(--deep-blue); }

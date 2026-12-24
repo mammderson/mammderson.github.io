@@ -118,7 +118,8 @@ export function Accommodations() {
       </h3>
       <p>
         {a.airbnb.body}{' '}
-        <ExternalLink url={links.airbnbWishlist}>{a.airbnb.browseLink}</ExternalLink>{' '}
+        <ExternalLink url={links.airbnbWishlist}>{a.airbnb.browseLink}</ExternalLink> or{' '}
+        <ExternalLink url={links.expedia}>{a.airbnb.orLink}</ExternalLink>{' '}
         {a.airbnb.afterBrowse}
       </p>
       <p>

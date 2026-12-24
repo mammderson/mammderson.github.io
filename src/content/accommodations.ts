@@ -64,6 +64,7 @@ export const accommodations = {
     title: 'Airbnb & carpool with friends',
     body: "Want to stretch your budget? Don't have a snow-appropriate car? Grab a few classmates, split an Airbnb, and carpool up together.",
     browseLink: 'Browse Airbnb', // inline link in the sentence, opens the Airbnb wishlist
+    orLink: 'Expedia', // second inline link, after "or"
     afterBrowse: 'and sign up below!',
     signupButton: 'Room & Ride sign-up', // big button, opens the rides + rooms Google Sheet
   },
