@@ -38,11 +38,10 @@ export function Swag() {
   const closeZoom = () => zoomRef.current?.close()
 
   return (
-    <Section id="swag" title="Swag" tag="New">
+    <Section id="swag" title={`Swag: ${swag.title}`} tag="New">
       {/* Text on the left, vertical photo carousel on the right (stacked on phones). The horizontal banner goes below both. */}
       <div className="swag-item">
         <div className="swag-text">
-          <h3 className="subsection-title">{swag.title}</h3>
           <p>{swag.body}</p>
           <p><strong>Price:</strong> {swag.price}</p>
           <p><strong>Pre-order:</strong> <a href={links.preOrderForm} target="_blank">Fill out this form</a></p>

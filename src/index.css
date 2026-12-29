@@ -66,6 +66,8 @@ a { color: var(--ucla-blue); }
 .nav-tag { position: absolute; top: -0.55rem; right: -0.9rem; padding: 0.1rem 0.35rem; border-radius: 999px; background: #e30000; color: var(--snow); font-size: 0.6rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; pointer-events: none; }
 /* Same pill, sitting inline at the end of a headline */
 .new-tag { display: inline-block; margin-left: 0.6rem; padding: 0.2rem 0.55rem; border-radius: 999px; background: #e30000; color: var(--snow); font-family: var(--font-body, sans-serif); font-size: 0.75rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: middle; }
+/* Smaller version beside the "Get inspired" subheader (wide heading and the collapsible's summary bar) */
+.reel-wide h4 .new-tag, .reel-box > summary .new-tag { margin-left: 0.4rem; padding: 0.1rem 0.35rem; font-size: 0.6rem; letter-spacing: 0.06em; } /* same size as .nav-tag */
 @media (max-width: 900px) { .nav li a > .nav-tag { top: 0.2rem; right: 0.3rem; } }
 .nav-brand { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--font-display); font-weight: 700 !important; letter-spacing: 0.04em; font-size: 1.25rem; text-transform: uppercase; }
 .nav-brand-logo { height: 2.25rem; width: auto; display: block; }
@@ -836,7 +838,7 @@ a.text-link:hover { color: #8bb8e8; } /* UCLA "Lighter Blue" */
   /* Match the other tiles in the open menu: same shape and padding (the pill's own smaller padding would win otherwise) */
   .nav li a.nav-tickets { display: flex; padding: 0.45rem 0.5rem; border-radius: 0.5rem; }
   /* PJ Party gets a full-width row of its own, so it stands out and Swag + FAQ pair up on the last row */
-  .nav ul.open li:last-child { grid-column: 1 / -1; } /* 7 links in 2 columns: the last one (FAQ) takes the whole bottom row */
+  .nav ul.open li:last-child:nth-child(odd) { grid-column: 1 / -1; } /* an odd number of links in 2 columns: the last one takes the whole bottom row; an even number fills the grid */
 }
 /* The PJ Party link in the nav's link list is gold, on wide screens and in the phone menu.
    (In the phone menu a dark tile would look like "the page you're on".) Same sheen as the blue pills. */
@@ -997,7 +999,6 @@ a.pill.pill-white:hover { border-color: var(--deep-blue); background: var(--deep
 .carousel-dot.active::before { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .carousel-track { scroll-behavior: auto; } }
 .swag-caption { margin-top: 0.1rem; font-size: 0.85rem; font-style: italic; color: var(--muted); text-align: center; }
-.section .swag-text .subsection-title { margin-top: 0; }
 .swag-zoom-carousel { width: min(92vw, calc((88dvh - 2rem) * 0.8)); color: var(--snow); }
 .swag-zoom-carousel .carousel-slide { background: none; cursor: zoom-out; }
 .swag-zoom-carousel .carousel-arrow:hover { background: rgb(255 255 255 / 0.15); }
@@ -1006,6 +1007,10 @@ a.pill.pill-white:hover { border-color: var(--deep-blue); background: var(--deep
 @media (max-width: 700px) {
   .swag-item { grid-template-columns: 1fr; gap: 1rem; }
   .swag-figure { max-width: 20rem; margin: 0 auto; }
+  /* The "Find your people" banner moves up to sit right under the Swag heading (on wide screens it stays at the bottom) */
+  #swag { display: flex; flex-direction: column; }
+  #swag > h2 { order: -2; }
+  #swag > .swag-banner { order: -1; margin: 0 0 1.5rem; }
 }
 
 /* Instagram reels under Day Activities > Off the slopes: tabs, one reel showing at a time */
@@ -1021,3 +1026,20 @@ a.pill.pill-white:hover { border-color: var(--deep-blue); background: var(--deep
 .reel-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; padding: 1.5rem; border: 1px solid var(--ice-border); border-radius: 0.75rem; background: var(--ice); text-align: center; }
 .reel-card-play { font-size: 2rem; color: var(--ucla-blue); }
 .reel-card-caption { font-weight: 600; color: var(--deep-blue); }
+
+/* Getting There: one group-rates style box with a pill per topic */
+details.group-rates.drive-box > summary::before { content: '🚗'; }
+.drive-group h4 { margin: 1rem 0 0.25rem; font-size: 1rem; }
+.drive-group p { margin: 0.25rem 0 0.5rem; }
+.drive-levels th, .drive-levels td { padding: 0.4rem 0.5rem; font-size: 0.9rem; vertical-align: top; }
+.drive-group p.drive-note { margin: -0.25rem 0 0.75rem; font-size: 0.8rem; color: var(--muted); }
+/* A phrase that opens a popup: dotted underline, looks like a link but stays on the page */
+.dotted-link {
+  padding: 0; border: none; border-bottom: 1.5px dotted var(--ucla-blue); background: none;
+  color: var(--ucla-blue); font: inherit; cursor: pointer;
+}
+.dotted-link:hover { color: var(--deep-blue); border-bottom-color: var(--deep-blue); }
+.tire-photo-caption { margin: 0.5rem 0 0; color: var(--snow); text-align: center; font-size: 0.9rem; }
+.drive-buttons { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.drive-buttons .button { padding: 0.35rem 0.8rem; font-size: 0.85rem; border-radius: 0.4rem; } /* smaller than the page's main buttons */
+.sources-note { margin-top: 0.75rem; font-size: 0.85rem; color: var(--muted); }

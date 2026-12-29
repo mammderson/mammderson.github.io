@@ -15,6 +15,10 @@
 //     "Group rates tab": a tab was picked (tab = lift, rentals, lessons or kids).
 //     "Group rates link": someone arrived through a #group-rates or #group-rates-<tab> link (link = that hash).
 //   - "Swag image zoom": the strap wrap teaser image was opened full size.
+//   - "Winter driving open": the "Winter driving info" box (Getting There) was expanded, by tapping it or through a #winter-driving-info link.
+//     "Winter driving tab": a tab was picked (tab = chains, roads or tips).
+//     "Winter driving link": someone arrived through a #winter-driving-info or #winter-driving-info-<tab> link (link = that hash).
+//   - "Tire marking photo": the dotted "M+S" link in Getting There > Chains was tapped (photo of the marking).
 //
 // Where visitors came from: share tagged links. Short ?r=<code> links are listed in content/shortLinks.ts
 // and expanded into utm_source / utm_campaign / utm_content before Umami loads.

@@ -12,6 +12,7 @@ interface NavLink {
 
 const navLinks: NavLink[] = [
   { id: 'stay', label: 'Room & Ride', tag: 'New' },
+  { id: 'getting-there', label: 'Getting There', tag: 'New' },
   { id: 'whatsapp', label: 'WhatsApp' },
   { id: 'day', label: 'Day Activities', phoneEmoji: '🎿' }, // hints that skiing & snowboarding are in here
   { id: 'pj-party', label: '🪩 PJ Party', highlight: true },

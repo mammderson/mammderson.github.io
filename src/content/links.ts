@@ -25,6 +25,14 @@ export const links = {
   expedia: 'https://www.expedia.com/Hotel-Search?selected=983564&startDate=2027-01-22&endDate=2027-01-24&adults=2&destination=Mammoth+Lakes%2C+California%2C+United+States+of+America&regionId=2363&sort=PRICE_LOW_TO_HIGH', // Accommodations > Airbnb & carpool with friends
   ridesRoomsSheet: 'https://docs.google.com/spreadsheets/d/1fk0f9R_po547a53NYTdwzDqVoSc0AK1WOhO-SUe6o5g/edit?usp=sharing', // Accommodations > Airbnb & Carpool with friends > Room & Ride sign-up (opens the Start here tab)
   freshTracks: 'https://freshtracksentertainment.com', // PJ Party > Music (the DJ's website)
+  // Getting There (driving, chains, road conditions). Caltrans and Mammoth's own pages first; Les Schwab is a retailer.
+  quickMap: 'https://quickmap.dot.ca.gov/', // Caltrans: live chain controls, closures, cameras
+  caltransChainControls: 'https://dot.ca.gov/travel/winter-driving-tips/chain-controls', // R1 / R2 / R3 definitions and chain rules
+  caltransChainChart: 'https://dot.ca.gov/-/media/dot-media/documents/chainrequire-a11y.pdf', // PDF: where the chains go on the wheels
+  caltransWinterVideo: 'https://www.youtube.com/watch?v=ssgAWdMfqz0', // Caltrans "Winter Driving Tips" (2:40)
+  lesSchwabChains: 'https://www.lesschwab.com/article/how-to-put-on-snow-chains-and-drive-safely.html', // video + steps for putting chains on
+  visitMammothChains: 'https://www.visitmammoth.com/blogs/snow-chains', // chain rules, how to install, where to buy in Mammoth
+  visitMammothDriving: 'https://www.visitmammoth.com/blogs/winter-driving/', // snow-smart driving checklist
   campusGroupsPjParty: 'https://cglink.me/2cV/r1930194',
   mountainReport: 'https://www.mammothmountain.com/on-the-mountain/mountain-report',
   roadConditions: 'https://www.mammothmountain.com/on-the-mountain/road-conditions',

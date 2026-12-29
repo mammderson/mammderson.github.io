@@ -68,7 +68,7 @@ export function ReelStrip() {
   if (isWide) {
     return (
       <div className="reel-wide">
-        <h4>{reels.title}</h4>
+        <h4>{reels.title}<span className="new-tag">New</span></h4>
         <div className="reel-strip">
           {reels.list.map((wideReel) => (
             <ReelSlide key={wideReel.kind === 'embed' ? wideReel.code : wideReel.linkKey} reel={wideReel} />
@@ -81,7 +81,7 @@ export function ReelStrip() {
   return (
     // The same collapsible box as the group rates: expanded by default, and the bar still collapses it
     <details className="group-rates reel-box" open>
-      <summary>{reels.title}</summary>
+      <summary>{reels.title}<span className="new-tag">New</span></summary>
       <div className="group-rates-tabs reel-tabs" role="tablist" aria-label="Instagram reels">
         {reels.list.map((tabReel, index) => (
           <button

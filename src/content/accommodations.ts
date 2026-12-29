@@ -24,17 +24,20 @@ export const pricing = {
 export const accommodations = {
   where: 'Limelight Mammoth',
   dates: 'Friday, January 22 – Sunday, January 24, 2027',
+  soldOutNote: 'Limelight is sold out for Friday (1/22) at the group price rate.',
+  soldOutAlternative: 'Try other hotels on', // then an Expedia link, " or an Airbnb with friends: see ", a link to the Airbnb section, " below."
+  soldOutFootnote: '*Room block rate for Friday 1/22 is already sold out',
   roomTypes: [
     { name: 'Deluxe King', maxPeople: 2 },
     { name: 'Deluxe Queen', maxPeople: 4 },
     { name: 'Sierra Bunks', maxPeople: 4 },
   ],
   rateNote:
-    'The discounted room block rate applies to every room type, Friday and Saturday night, and is available until Jan 4, 2027.',
+    'The discounted room block rate applies to every room type and is available until Jan 4, 2027*.',
   optionalNote:
     'Booking at Limelight Mammoth is optional but highly recommended: close to friends, convenient amenities and all the group action in one place. There are very limited bunk rooms available.',
   flexibilityNote:
-    'Booking is flexible based on your arrival and departure plans. Most people arrive between Friday morning and Friday afternoon, but feel free to coordinate rides with others as schedules vary. The room block rate is available from Wednesday, January 20 through Sunday, January 24, so you can extend your stay if you like.',
+    'Booking is flexible based on your arrival and departure plans. Most people arrive between Friday morning and Friday afternoon, but feel free to coordinate rides with others as schedules vary. The room block rate is available from Wednesday, January 20 through Sunday, January 24*, so you can extend your stay if you like.',
   parking: {
     summary: 'Parking is valet only, at $15/night/car. It includes ski valet and storage.',
     warning: 'No skis or snowboards are allowed in the rooms.',

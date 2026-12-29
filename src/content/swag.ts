@@ -1,6 +1,6 @@
 // Swag section. The image (src/content/assets/swag-strap-wrap-teaser.jpg) is a teaser: final color and design are still in progress.
 export const swag = {
-  title: 'Mammderson strap wrap',
+  title: 'Mammderson Strap Wrap', // shown in the section heading after "Swag: "
   body: 'Wrap it around the back of your goggle strap so you can spot fellow Bruins on the slopes. It doubles as a luggage handle identifier, too.',
   price: '$7', // shown after "Price:"
   preOrderLink: 'To pre-order, all you have to do is fill out a very short {link}.',

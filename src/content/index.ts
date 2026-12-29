@@ -1,6 +1,7 @@
 export { event, deadlines } from './event'
 export { links } from './links'
 export { accommodations, pricing } from './accommodations'
+export { gettingThere } from './gettingThere'
 export { whatsapp } from './whatsapp'
 export { friday } from './friday'
 export { saturday } from './saturday'

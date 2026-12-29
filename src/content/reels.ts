@@ -16,6 +16,6 @@ export const reels = {
   title: 'Get inspired',
   list: [
     { kind: 'embed', label: '10 non-skiing activities', code: 'DglWhEjzJov', account: 'gisellelelux' },
-    { kind: 'embed', label: '3-day adventure', code: 'DGPekMEROdX', account: 'lisarosaa' },
+    { kind: 'embed', label: '3-day itinerary', code: 'DGPekMEROdX', account: 'lisarosaa' },
   ] satisfies Reel[] as Reel[],
 }

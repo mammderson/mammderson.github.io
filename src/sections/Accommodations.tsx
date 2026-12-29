@@ -42,6 +42,7 @@ const limelightTabs: Tab[] = [
         <BulletList items={a.roomTypes.map((r) => `${r.name} (max ${r.maxPeople} people)`)} />
         <p>{a.rateNote}</p>
         <p>{a.flexibilityNote}</p>
+        <p>{a.soldOutFootnote}</p>
       </>
     ),
   },
@@ -103,11 +104,15 @@ export function Accommodations() {
         <MapPill provider="google" url={links.limelightGoogleMaps} />
       </p>
       <p>{a.optionalNote}</p>
+      <Callout type="warning">
+        {a.soldOutNote} {a.soldOutAlternative} <ExternalLink url={links.expedia}>{a.airbnb.orLink}</ExternalLink> or an Airbnb
+        with friends: see <strong>{a.airbnb.title}</strong> below.
+      </Callout>
+      <Callout type="deadline">{a.howToBook.note}</Callout>
       <p>Room block name: <strong>{a.howToBook.roomBlockName}</strong></p>
       <p>
         <ExternalLink url={links.roomBlockBooking} variant="button">Book your room</ExternalLink>
       </p>
-      <Callout type="deadline">{a.howToBook.note}</Callout>
       <details className="group-rates stay-box">
         <summary>Booking & details</summary>
         <Tabs tabs={limelightTabs} label="Limelight details" className="group-rates-tabs" />

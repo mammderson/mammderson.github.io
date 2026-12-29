@@ -18,8 +18,8 @@ export const faq: FaqItem[] = [
     showDeadlines: true,
   },
   {
-    question: 'Who can come to the Saturday party?',
-    answer: 'Open to all FEMBAs, FEMBA significant others, FEMBA friends and Outdoor Adventures Club (OAC)!',
+    question: 'Who can come to the Saturday PJ Party?',
+    answer: 'Open to all UCLA Anderson students, significant others, and friends!',
   },
   {
     question: 'How long does it take to get to Mammoth Mountain?',
@@ -29,7 +29,8 @@ export const faq: FaqItem[] = [
   {
     question: 'How can I be prepared for driving in the snow?',
     answer:
-      "Driving in the snow really depends on your comfort level and risk tolerance. If you're not used to winter conditions, it's best to drive with someone who is. Four wheel drive is strongly recommended, and bring snow chains in case there's fresh powder, but use your best judgment based on conditions. Most importantly, always have a plan. Please check these for the latest updates:",
+      "Good news: a regular two-wheel-drive car is fine. Carry chains, put them on when highway signs say they're required. Chain rules, how to put them on, where to buy them and road conditions are all in {link}. Not comfortable driving in snow? Ride with a buddy who is! Check the latest road conditions below.",
+    inlineLink: { label: 'Getting There', href: '#getting-there' },
     linkKeys: [
       { label: "Mammoth's Mountain Report", key: 'mountainReport' },
       { label: 'US-395 Road Conditions', key: 'roadConditions' },
