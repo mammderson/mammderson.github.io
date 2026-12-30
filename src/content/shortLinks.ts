@@ -29,4 +29,6 @@ export const shortLinks: Record<string, ShortLink> = {
   emba: {source: 'tr', campaign: 'outreach', content: 'emba' },
   // Link back to the site from the Google Sheet "Start here" tab (rides + rooms signup)
   sheet: { source: 'sheet', campaign: 'rides-rooms' },
+  // Promo push #1 (cohort-wide Slack post: PJ Party, Getting There, swag, Room & Ride)
+  newyear: { source: 'slack', campaign: 'newyear' },
 }
